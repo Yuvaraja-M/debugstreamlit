@@ -15,4 +15,5 @@ mlflow
 sentence-transformers
 langchain-groq
 gradio
-streamlit
+streamlit 
+mcp
