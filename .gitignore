@@ -1,0 +1,10 @@
+.env
+debugenv/
+chroma_db/
+mlruns/
+*.db 
+__pycache__/
+.pytest_cache/
+debugagent/
+debug_agent/
+debugagent.zip

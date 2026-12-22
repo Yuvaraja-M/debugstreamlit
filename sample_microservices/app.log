@@ -1,0 +1,5 @@
+2026-12-14T10:00:01Z INFO  auth-service trace_id=trace-11111 Verified token for user-42
+2026-12-14T10:01:12Z INFO  inventory-service trace_id=trace-89231 Reserved 1 unit of SKU-101
+2026-12-14T10:01:14Z ERROR order-service trace_id=trace-89231 Calling payment_service with timeout=2s
+2026-12-14T10:01:16Z ERROR order-service trace_id=trace-89231 TimeoutError: Payment processing failed: ConnectionTimeout after 2s in call_payment_gateway
+2026-12-14T10:02:05Z ERROR inventory-service trace_id=trace-99999 RuntimeError: Insufficient stock for SKU-102: requested 2, available 0
